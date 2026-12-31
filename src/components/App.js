@@ -22,7 +22,7 @@ const route = createBrowserRouter([
 const App = () => {
   return (
     <div>
-      <RouterProvider route={route} />
+      <RouterProvider router={route} />
     </div>
   )
 }

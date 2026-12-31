@@ -3,9 +3,10 @@ import { useParams } from "react-router-dom";
 
 
 const ProductPage = (props) => {
-  const { data } = props.data;
+  const { data } = props;
   const { id } = useParams();
-  const product = data.find(ele => ele.id === id);
+  console.log(id);
+  const product = data.find(ele => ele.id === Number(id));
   return (
     <div>
       <p>{product.name}</p>
