@@ -11,8 +11,7 @@ const ProductPage = (props) => {
   return (
     <div>
       <h1>Item {id}</h1>
-      <p>{product.name}</p>
-      <p>{product.price}</p>
+      <p>{product.description}</p>
     </div>
   )
 }
