@@ -1,17 +1,22 @@
 import React from 'react'
 import Card from './Card'
-import {NavLink} from "react-router-dom"
+import { NavLink } from "react-router-dom"
 
 const Products = ({ data }) => {
     return (
         <div>
-            {
-                data.map((ele) => (
-                    <NavLink to={`/items/${ele.id}`} key={ele.id}>
-                        <Card info={ele} />
-                    </NavLink>
-                ))
-            }
+            <h1>Item List</h1>
+            <ul>
+                {
+                    data.map((ele) => (
+                        <li key={ele.id}>
+                            <NavLink to={`/items/${ele.id}`} >
+                                <Card info={ele} />
+                            </NavLink>
+                        </li>
+                    ))
+                }
+            </ul>
 
         </div>
     )
